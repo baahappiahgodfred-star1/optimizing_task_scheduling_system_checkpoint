@@ -141,4 +141,4 @@ Memory estimation modeling
 
 👨‍💻 Author
 
-Sylvestre IBOMBO GAKOSSO
+Godfred Appiah Baah
